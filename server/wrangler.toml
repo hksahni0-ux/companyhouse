@@ -1,0 +1,18 @@
+name = "companylens-licensing"
+main = "worker.js"
+compatibility_date = "2026-09-01"
+compatibility_flags = ["nodejs_compat"]
+
+kv_namespaces = [
+  { binding = "LICENSES", id = "a995ccdeafe345aaaad9fc6e3697fcf2" }
+]
+
+d1_databases = [
+  { binding = "DB", database_name = "companylens-accounts", database_id = "836e3d34-fa4f-453a-a356-15c2b76c83dc" }
+]
+
+[vars]
+# Must be on a domain verified with Resend, or emails only reach your own
+# Resend account address instead of real customers. Update after verifying.
+FROM_EMAIL = "onboarding@resend.dev"
+CONTACT_EMAIL = "hksahni0@gmail.com"

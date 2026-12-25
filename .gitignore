@@ -1,0 +1,8 @@
+node_modules/
+dist/
+release/
+*.log
+.DS_Store
+license-private-key.pem
+server/.wrangler/
+server/.dev.vars
